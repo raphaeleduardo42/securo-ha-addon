@@ -8,29 +8,17 @@ startup: application
 boot: auto
 homeassistant: "2023.1.0"
 
+image: ghcr.io/raphaeleduardo42/{arch}-addon-securo
+
 arch:
   - aarch64
   - amd64
-  - armhf
-  - armv7
-  - i386
 
 ports:
   3000/tcp: 3000
 
 ports_description:
   3000/tcp: Securo Web Interface (direct access)
-
-map:
-  - addon_config:rw
-
-ingress: true
-ingress_port: 3000
-panel_icon: mdi:bank
-panel_title: Securo
-
-ports_description:
-  3000/tcp: Securo Web Interface
 
 map:
   - addon_config:rw
